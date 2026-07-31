@@ -1,6 +1,17 @@
 API de Análise de Desempenho de Alunos.
 
-A ideia é receber uma lista de notas e devolver métricas como média, mediana, moda, variância, desvio padrão, nota mínima, nota máxima e uma classificação final, por exemplo: aprovado, recuperação ou reprovado. Isso te obriga a repetir a mesma arquitetura do projeto atual, mas com mais regras de negócio e mais casos de teste.
+A ideia é receber uma lista de notas e devolver métricas como:
+(✔, ❌)
+média, (.mean())
+mediana, (.median())
+moda, (.mode())
+variância, (.variance())
+desvio padrão, (.stdev())
+nota mínima, (.min())
+nota máxima e uma (.max())
+classificação final, por exemplo: aprovado, recuperação ou reprovado. 
+
+Isso te obriga a repetir a mesma arquitetura do projeto atual, mas com mais regras de negócio e mais casos de teste.
 
 O que você praticaria
 
@@ -14,7 +25,7 @@ Estrutura sugerida
 
 drivers/: implementação com NumPy ou cálculo manual
 calculators/: uma classe por operação ou por grupo de métricas
-errors/: erros de validação e controlador de erro
+errors/: erros de validação e controlador de erro         
 factories/: montagem dos calculadores
 routes/: endpoints da API
 tests/: cenários de sucesso e falha
